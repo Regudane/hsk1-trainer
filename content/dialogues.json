@@ -8456,7 +8456,7 @@
         {
           "text": {
             "hanzi": "在椅子下边",
-            "pinyin": "Zài yǐzi xiàbiān",
+            "pinyin": "Zài yǐzi xiàbian",
             "tokens": [
               {
                 "text": "在",
@@ -8485,9 +8485,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }

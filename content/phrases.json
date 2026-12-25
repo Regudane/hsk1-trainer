@@ -15,9 +15,9 @@
         "slow": "phrases/p001.xiaoxiao.slow.mp3"
       },
       "b": {
-        "voice": "yunxi",
-        "normal": "phrases/p001.yunxi.normal.mp3",
-        "slow": "phrases/p001.yunxi.slow.mp3"
+        "voice": "yunyang",
+        "normal": "phrases/p001.yunyang.normal.mp3",
+        "slow": "phrases/p001.yunyang.slow.mp3"
       }
     }
   },
@@ -59,9 +59,9 @@
         "slow": "phrases/p003.xiaoxiao.slow.mp3"
       },
       "b": {
-        "voice": "yunxi",
-        "normal": "phrases/p003.yunxi.normal.mp3",
-        "slow": "phrases/p003.yunxi.slow.mp3"
+        "voice": "yunjian",
+        "normal": "phrases/p003.yunjian.normal.mp3",
+        "slow": "phrases/p003.yunjian.slow.mp3"
       }
     }
   },
@@ -76,14 +76,14 @@
     "gloss": "not busy",
     "audio": {
       "a": {
-        "voice": "xiaoxiao",
-        "normal": "phrases/p004.xiaoxiao.normal.mp3",
-        "slow": "phrases/p004.xiaoxiao.slow.mp3"
-      },
-      "b": {
         "voice": "yunxi",
         "normal": "phrases/p004.yunxi.normal.mp3",
         "slow": "phrases/p004.yunxi.slow.mp3"
+      },
+      "b": {
+        "voice": "yunyang",
+        "normal": "phrases/p004.yunyang.normal.mp3",
+        "slow": "phrases/p004.yunyang.slow.mp3"
       }
     }
   },
@@ -164,14 +164,14 @@
     "gloss": "one year",
     "audio": {
       "a": {
-        "voice": "xiaoxiao",
-        "normal": "phrases/p008.xiaoxiao.normal.mp3",
-        "slow": "phrases/p008.xiaoxiao.slow.mp3"
+        "voice": "yunyang",
+        "normal": "phrases/p008.yunyang.normal.mp3",
+        "slow": "phrases/p008.yunyang.slow.mp3"
       },
       "b": {
-        "voice": "yunxi",
-        "normal": "phrases/p008.yunxi.normal.mp3",
-        "slow": "phrases/p008.yunxi.slow.mp3"
+        "voice": "yunjian",
+        "normal": "phrases/p008.yunjian.normal.mp3",
+        "slow": "phrases/p008.yunjian.slow.mp3"
       }
     }
   },
@@ -213,9 +213,9 @@
         "slow": "phrases/p010.xiaoxiao.slow.mp3"
       },
       "b": {
-        "voice": "yunxi",
-        "normal": "phrases/p010.yunxi.normal.mp3",
-        "slow": "phrases/p010.yunxi.slow.mp3"
+        "voice": "xiaoyi",
+        "normal": "phrases/p010.xiaoyi.normal.mp3",
+        "slow": "phrases/p010.xiaoyi.slow.mp3"
       }
     }
   },
@@ -236,9 +236,9 @@
         "slow": "phrases/p011.xiaoxiao.slow.mp3"
       },
       "b": {
-        "voice": "yunxi",
-        "normal": "phrases/p011.yunxi.normal.mp3",
-        "slow": "phrases/p011.yunxi.slow.mp3"
+        "voice": "xiaoxiao",
+        "normal": "phrases/p011.xiaoxiao.normal.mp3",
+        "slow": "phrases/p011.xiaoxiao.slow.mp3"
       }
     }
   }

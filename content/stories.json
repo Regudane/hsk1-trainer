@@ -11652,7 +11652,7 @@
           },
           {
             "hanzi": "在椅子下边",
-            "pinyin": "Zài yǐzi xiàbiān",
+            "pinyin": "Zài yǐzi xiàbian",
             "tokens": [
               {
                 "text": "在",
@@ -11681,9 +11681,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -11982,7 +11982,7 @@
         "options": [
           {
             "hanzi": "超市前边",
-            "pinyin": "Chāoshì qiánbiān",
+            "pinyin": "Chāoshì qiánbian",
             "tokens": [
               {
                 "text": "超市",
@@ -12003,9 +12003,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -12014,7 +12014,7 @@
           },
           {
             "hanzi": "书店后边",
-            "pinyin": "Shūdiàn hòubiān",
+            "pinyin": "Shūdiàn hòubian",
             "tokens": [
               {
                 "text": "书店",
@@ -12035,9 +12035,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -12046,7 +12046,7 @@
           },
           {
             "hanzi": "超市后边",
-            "pinyin": "Chāoshì hòubiān",
+            "pinyin": "Chāoshì hòubian",
             "tokens": [
               {
                 "text": "超市",
@@ -12067,9 +12067,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -12082,7 +12082,7 @@
       {
         "question": {
           "hanzi": "查理在超市前边的时候，安娜在哪儿？",
-          "pinyin": "Chálǐ zài chāoshì qiánbiān de shíhou, Ānnà zài nǎr?",
+          "pinyin": "Chálǐ zài chāoshì qiánbian de shíhou, Ānnà zài nǎr?",
           "tokens": [
             {
               "text": "查理",
@@ -12120,9 +12120,9 @@
             },
             {
               "text": "边",
-              "pinyin": "biān",
+              "pinyin": "bian",
               "syllables": [
-                "biān"
+                "bian"
               ],
               "word": "w011"
             },
@@ -12185,7 +12185,7 @@
         "options": [
           {
             "hanzi": "在他后边",
-            "pinyin": "Zài tā hòubiān",
+            "pinyin": "Zài tā hòubian",
             "tokens": [
               {
                 "text": "在",
@@ -12213,9 +12213,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -13586,7 +13586,7 @@
         "options": [
           {
             "hanzi": "在书店后边",
-            "pinyin": "Zài shūdiàn hòubiān",
+            "pinyin": "Zài shūdiàn hòubian",
             "tokens": [
               {
                 "text": "在",
@@ -13615,9 +13615,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -13626,7 +13626,7 @@
           },
           {
             "hanzi": "在小明家前边",
-            "pinyin": "Zài Xiǎomíng jiā qiánbiān",
+            "pinyin": "Zài Xiǎomíng jiā qiánbian",
             "tokens": [
               {
                 "text": "在",
@@ -13663,9 +13663,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }
@@ -13674,7 +13674,7 @@
           },
           {
             "hanzi": "在查理家后边的超市后边",
-            "pinyin": "Zài Chálǐ jiā hòubiān de chāoshì hòubiān",
+            "pinyin": "Zài Chálǐ jiā hòubian de chāoshì hòubian",
             "tokens": [
               {
                 "text": "在",
@@ -13711,9 +13711,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               },
@@ -13744,9 +13744,9 @@
               },
               {
                 "text": "边",
-                "pinyin": "biān",
+                "pinyin": "bian",
                 "syllables": [
-                  "biān"
+                  "bian"
                 ],
                 "word": "w011"
               }

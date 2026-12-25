@@ -8,7 +8,7 @@
     "wordReadings": [
       "nín"
     ],
-    "gloss": "honorific for 'you'",
+    "gloss": "you (polite)",
     "radical": "心",
     "decomposition": "⿱你心",
     "components": [
@@ -71,7 +71,7 @@
     "wordReadings": [
       "hǎo"
     ],
-    "gloss": "good, excellent, fine",
+    "gloss": "good; well",
     "radical": "女",
     "decomposition": "⿰女子",
     "components": [
@@ -134,7 +134,7 @@
     "wordReadings": [
       "hěn"
     ],
-    "gloss": "very, quite, much",
+    "gloss": "very",
     "radical": "彳",
     "decomposition": "⿰彳艮",
     "components": [
@@ -195,7 +195,7 @@
     "wordReadings": [
       "jiàn"
     ],
-    "gloss": "to see, to observe, to meet",
+    "gloss": "to see; to meet",
     "radical": "见",
     "decomposition": "⿵冂儿",
     "components": [
@@ -224,8 +224,8 @@
         },
         {
           "part": "儿",
-          "meaning": "legs",
-          "role": "meaning"
+          "meaning": "son, here legs",
+          "role": "shape"
         }
       ],
       "story": "A big eye 冂 walking about on legs 儿 — it goes everywhere to see 见.",
@@ -254,7 +254,7 @@
     "wordReadings": [
       "nǐ"
     ],
-    "gloss": "you, second person pronoun",
+    "gloss": "you",
     "radical": "亻",
     "decomposition": "⿰亻尔",
     "components": [
@@ -315,7 +315,7 @@
     "wordReadings": [
       "wǒ"
     ],
-    "gloss": "I, me, my",
+    "gloss": "I; me",
     "radical": "戈",
     "decomposition": "⿰扌戈",
     "components": [
@@ -375,7 +375,7 @@
     "wordReadings": [
       "zài"
     ],
-    "gloss": "again, twice, re-",
+    "gloss": "again; then",
     "radical": "冂",
     "decomposition": "⿱一冉",
     "components": [
@@ -434,7 +434,7 @@
     "wordReadings": [
       "kè"
     ],
-    "gloss": "guest, traveller, customer",
+    "gloss": "guest",
     "radical": "宀",
     "decomposition": "⿱宀各",
     "components": [
@@ -495,7 +495,7 @@
     "wordReadings": [
       "qǐ"
     ],
-    "gloss": "to begin, to initiate, to rise",
+    "gloss": "to get up; to rise",
     "radical": "走",
     "decomposition": "⿺走己",
     "components": [
@@ -559,7 +559,7 @@
       "qi",
       "qì"
     ],
-    "gloss": "air, gas, steam",
+    "gloss": "air; steam",
     "radical": "气",
     "decomposition": "⿱亻？",
     "components": [
@@ -612,7 +612,7 @@
       "bú",
       "bu"
     ],
-    "gloss": "no, not, un-",
+    "gloss": "not; no",
     "radical": "一",
     "decomposition": "⿱一？",
     "components": [
@@ -665,7 +665,7 @@
     "wordReadings": [
       "qǐng"
     ],
-    "gloss": "to ask, to request, to invite",
+    "gloss": "please; to invite",
     "radical": "讠",
     "decomposition": "⿰讠青",
     "components": [
@@ -728,7 +728,7 @@
     "wordReadings": [
       "guān"
     ],
-    "gloss": "frontier pass, to close, to shut",
+    "gloss": "to concern; to shut",
     "radical": "丷",
     "decomposition": "⿱丷天",
     "components": [
@@ -758,7 +758,7 @@
           "role": "shape"
         }
       ],
-      "story": "Slide two bolts 丷 across heaven's 天 gate to shut 关 it tight.",
+      "story": "Two bolts 丷 slide across the sky's 天 gate: shut! What's outside doesn't concern 关 you. 没关系!",
       "sound": "",
       "origin": null
     },
@@ -786,7 +786,7 @@
     "wordReadings": [
       "méi"
     ],
-    "gloss": "not, none, gone",
+    "gloss": "to not have; didn't",
     "radical": "氵",
     "decomposition": "⿰氵殳",
     "components": [
@@ -847,7 +847,7 @@
     "wordReadings": [
       "shì"
     ],
-    "gloss": "affair, matter, business",
+    "gloss": "thing; matter",
     "radical": "亅",
     "decomposition": "⿻⿳一口彐亅",
     "components": [
@@ -871,12 +871,12 @@
       "parts": [
         {
           "part": "一",
-          "meaning": "lid",
+          "meaning": "one, here a lid",
           "role": "shape"
         },
         {
           "part": "口",
-          "meaning": "box",
+          "meaning": "mouth, here a box",
           "role": "shape"
         },
         {
@@ -890,7 +890,7 @@
           "role": "shape"
         }
       ],
-      "story": "A hand 彐 holds up a pole 亅 with a sign, a box 口 under a lid 一: open for business 事.",
+      "story": "A hand 彐 holds up a pole 亅 with a sign, a box 口 under a lid 一: there's a thing 事 to see to.",
       "sound": "Like the 'shir' in 'shirt', falling — not 'she'. Same sound as 是 (to be).",
       "origin": null
     },
@@ -922,7 +922,7 @@
     "wordReadings": [
       "duì"
     ],
-    "gloss": "correct, right, facing",
+    "gloss": "correct; right; towards",
     "radical": "寸",
     "decomposition": "⿰又寸",
     "components": [
@@ -980,7 +980,7 @@
     "wordReadings": [
       "xi"
     ],
-    "gloss": "system, line, link",
+    "gloss": "to link; to tie",
     "radical": "糸",
     "decomposition": "⿱丿糸",
     "components": [
@@ -1039,7 +1039,7 @@
     "wordReadings": [
       "xiè"
     ],
-    "gloss": "to thank, to refuse politely",
+    "gloss": "to thank",
     "radical": "讠",
     "decomposition": "⿰讠射",
     "components": [
@@ -1103,7 +1103,7 @@
     "wordReadings": [
       "dà"
     ],
-    "gloss": "big, great, vast",
+    "gloss": "big; large",
     "radical": "大",
     "decomposition": "⿻一人",
     "components": [
@@ -1156,7 +1156,7 @@
     "wordReadings": [
       "men"
     ],
-    "gloss": "plural marker for pronouns and some nouns",
+    "gloss": "makes it plural (we, you, they)",
     "radical": "亻",
     "decomposition": "⿰亻门",
     "components": [
@@ -1218,7 +1218,7 @@
     "wordReadings": [
       "jiā"
     ],
-    "gloss": "house, home, residence",
+    "gloss": "home; family",
     "radical": "宀",
     "decomposition": "⿱宀豕",
     "components": [
@@ -1282,7 +1282,7 @@
     "wordReadings": [
       "tā"
     ],
-    "gloss": "other, another, he",
+    "gloss": "he; him",
     "radical": "亻",
     "decomposition": "⿰亻也",
     "components": [
@@ -1340,7 +1340,7 @@
     "wordReadings": [
       "tā"
     ],
-    "gloss": "she, her",
+    "gloss": "she; her",
     "radical": "女",
     "decomposition": "⿰女也",
     "components": [
@@ -1399,7 +1399,7 @@
     "wordReadings": [
       "shén"
     ],
-    "gloss": "what? mixed, miscellaneous",
+    "gloss": "what (in shénme)",
     "radical": "亻",
     "decomposition": "⿰亻十",
     "components": [
@@ -1455,7 +1455,7 @@
     "wordReadings": [
       "me"
     ],
-    "gloss": "interrogative particle",
+    "gloss": "ending of question words (what, how)",
     "radical": "丿",
     "decomposition": "⿱丿厶",
     "components": [
@@ -1512,7 +1512,7 @@
     "wordReadings": [
       "míng"
     ],
-    "gloss": "name, position, rank",
+    "gloss": "name",
     "radical": "口",
     "decomposition": "⿸夕口",
     "components": [
@@ -1570,7 +1570,7 @@
     "wordReadings": [
       "ne"
     ],
-    "gloss": "wool, interrogative or emphatic final particle",
+    "gloss": "what about…?; shows it's going on now",
     "radical": "口",
     "decomposition": "⿰口尼",
     "components": [
@@ -1630,7 +1630,7 @@
     "wordReadings": [
       "jiào"
     ],
-    "gloss": "cry, shout, to call",
+    "gloss": "to be called; to call",
     "radical": "口",
     "decomposition": "⿰口丩",
     "components": [
@@ -1688,7 +1688,7 @@
       "zì",
       "zi"
     ],
-    "gloss": "character, letter, symbol",
+    "gloss": "character; written word",
     "radical": "子",
     "decomposition": "⿱宀子",
     "components": [
@@ -1748,7 +1748,7 @@
     "wordReadings": [
       "wèn"
     ],
-    "gloss": "to ask about, to inquire after",
+    "gloss": "to ask",
     "radical": "门",
     "decomposition": "⿵门口",
     "components": [
@@ -1808,7 +1808,7 @@
     "wordReadings": [
       "lǎo"
     ],
-    "gloss": "old, aged, experienced",
+    "gloss": "old; experienced",
     "radical": "老",
     "decomposition": "⿱耂匕",
     "components": [
@@ -1866,7 +1866,7 @@
     "wordReadings": [
       "ma"
     ],
-    "gloss": "final interrogative particle",
+    "gloss": "makes a yes or no question",
     "radical": "口",
     "decomposition": "⿰口马",
     "components": [
@@ -1925,7 +1925,7 @@
       "shēng",
       "sheng"
     ],
-    "gloss": "life, lifetime, birth",
+    "gloss": "student; to be born",
     "radical": "生",
     "decomposition": "⿻一土",
     "components": [
@@ -1952,7 +1952,7 @@
       "parts": [
         {
           "part": "一",
-          "meaning": "sprout",
+          "meaning": "one, here a sprout",
           "role": "shape"
         },
         {
@@ -1989,7 +1989,7 @@
     "wordReadings": [
       "shī"
     ],
-    "gloss": "teacher, professional, master",
+    "gloss": "teacher; master",
     "radical": "巾",
     "decomposition": "⿰刂帀",
     "components": [
@@ -2047,7 +2047,7 @@
     "wordReadings": [
       "shì"
     ],
-    "gloss": "to be, indeed, right",
+    "gloss": "to be (am, is, are); yes",
     "radical": "日",
     "decomposition": "⿱日疋",
     "components": [
@@ -2108,7 +2108,7 @@
     "wordReadings": [
       "tóng"
     ],
-    "gloss": "same, similar, together with",
+    "gloss": "same; together",
     "radical": "口",
     "decomposition": "⿵凡口",
     "components": [
@@ -2166,7 +2166,7 @@
     "wordReadings": [
       "xué"
     ],
-    "gloss": "learning, knowledge, science",
+    "gloss": "to learn; to study",
     "radical": "子",
     "decomposition": "⿱⿱⺍冖子",
     "components": [
@@ -2244,7 +2244,7 @@
     "wordReadings": [
       "péng"
     ],
-    "gloss": "friend, pal, acquaintance",
+    "gloss": "friend",
     "radical": "月",
     "decomposition": "⿰月月",
     "components": [
@@ -2307,7 +2307,7 @@
     "wordReadings": [
       "guó"
     ],
-    "gloss": "country, nation, state",
+    "gloss": "country",
     "radical": "囗",
     "decomposition": "⿴囗玉",
     "components": [
@@ -2368,7 +2368,7 @@
     "wordReadings": [
       "rén"
     ],
-    "gloss": "man, person, people",
+    "gloss": "person; people",
     "radical": "人",
     "decomposition": "？",
     "components": [],
@@ -2414,7 +2414,7 @@
     "wordReadings": [
       "shéi"
     ],
-    "gloss": "who? whom? whose? anyone?",
+    "gloss": "who",
     "radical": "讠",
     "decomposition": "⿰讠隹",
     "components": [
@@ -2476,7 +2476,7 @@
     "wordReadings": [
       "nǎ"
     ],
-    "gloss": "which? where? how?",
+    "gloss": "which",
     "radical": "口",
     "decomposition": "⿰口那",
     "components": [
@@ -2511,7 +2511,7 @@
         }
       ],
       "story": "Add a mouth 口 to that 那 and ask: which 哪 one?",
-      "sound": "那 nà gives the sound: nǎ dips like a question — 'nah?'",
+      "sound": "那 nà gives the sound: nǎ dips like a question — 'nah?' People often say něi in 哪个 (něi ge).",
       "origin": "pictophonetic"
     },
     "strokeParts": {
@@ -2541,7 +2541,7 @@
     "wordReadings": [
       "zhōng"
     ],
-    "gloss": "central, center, middle",
+    "gloss": "middle; China",
     "radical": "丨",
     "decomposition": "⿻口丨",
     "components": [
@@ -2597,7 +2597,7 @@
       "you",
       "yǒu"
     ],
-    "gloss": "friend, companion, fraternity",
+    "gloss": "friend",
     "radical": "又",
     "decomposition": "⿸？又",
     "components": [
@@ -2655,7 +2655,7 @@
     "wordReadings": [
       "gāo"
     ],
-    "gloss": "tall, lofty, high",
+    "gloss": "tall; high",
     "radical": "高",
     "decomposition": "⿳亠口冋",
     "components": [
@@ -2682,7 +2682,7 @@
         },
         {
           "part": "口",
-          "meaning": "window",
+          "meaning": "mouth, here a window",
           "role": "shape"
         },
         {
@@ -2724,7 +2724,7 @@
     "wordReadings": [
       "rèn"
     ],
-    "gloss": "to know, to recognize, to understand",
+    "gloss": "to recognise; to know",
     "radical": "讠",
     "decomposition": "⿰讠人",
     "components": [
@@ -2780,7 +2780,7 @@
     "wordReadings": [
       "shi"
     ],
-    "gloss": "knowledge, to understand, to recognize",
+    "gloss": "to know (someone)",
     "radical": "讠",
     "decomposition": "⿰讠只",
     "components": [
@@ -2839,7 +2839,7 @@
     "wordReadings": [
       "nà"
     ],
-    "gloss": "that, that one, those",
+    "gloss": "that; in that case",
     "radical": "阝",
     "decomposition": "⿰⿹？？阝",
     "components": [
@@ -2869,7 +2869,7 @@
         }
       ],
       "story": "Point to that 那 town 阝 way over there.",
-      "sound": "Like 'nah!', falling: 'Nah, not this one — that one.'",
+      "sound": "Like 'nah!', falling: 'Nah, not this one — that one.' People often say nèi in 那个 (nèi ge).",
       "origin": null
     },
     "strokeParts": {
@@ -2896,7 +2896,7 @@
     "wordReadings": [
       "zhè"
     ],
-    "gloss": "this, these, such",
+    "gloss": "this",
     "radical": "辶",
     "decomposition": "⿺辶文",
     "components": [
@@ -2932,7 +2932,7 @@
         }
       ],
       "story": "Walk 辶 over and look at this 这 writing 文 right here.",
-      "sound": "zh is like the j in 'jump': zhè sounds like 'juh', falling.",
+      "sound": "zh is like the j in 'jump': zhè sounds like 'juh', falling. People often say zhèi in 这个 (zhèi ge).",
       "origin": null
     },
     "strokeParts": {
@@ -2960,7 +2960,7 @@
     "wordReadings": [
       "xiǎo"
     ],
-    "gloss": "small, tiny, insignificant",
+    "gloss": "small; young",
     "radical": "小",
     "decomposition": "⿻亅八",
     "components": [
@@ -3014,7 +3014,7 @@
     "wordReadings": [
       "xìng"
     ],
-    "gloss": "to thrive, to prosper, to flourish",
+    "gloss": "happy mood; excitement",
     "radical": "八",
     "decomposition": "⿳⺍一八",
     "components": [
@@ -3041,12 +3041,12 @@
         },
         {
           "part": "一",
-          "meaning": "table",
+          "meaning": "one, here a table",
           "role": "shape"
         },
         {
           "part": "八",
-          "meaning": "legs",
+          "meaning": "eight, here legs",
           "role": "shape"
         }
       ],
@@ -3079,7 +3079,7 @@
     "wordReadings": [
       "èr"
     ],
-    "gloss": "two, twice",
+    "gloss": "two",
     "radical": "二",
     "decomposition": "⿱一一",
     "components": [
@@ -3133,7 +3133,7 @@
     "wordReadings": [
       "líng"
     ],
-    "gloss": "zero, fragment, fraction",
+    "gloss": "zero",
     "radical": "雨",
     "decomposition": "⿱雨令",
     "components": [
@@ -3335,7 +3335,7 @@
         },
         {
           "part": "儿",
-          "meaning": "legs",
+          "meaning": "son, here legs",
           "role": "shape"
         }
       ],
@@ -3368,7 +3368,7 @@
       "yí",
       "yì"
     ],
-    "gloss": "one, a, an",
+    "gloss": "one",
     "radical": "一",
     "decomposition": "？",
     "components": [],
@@ -3416,7 +3416,7 @@
     "wordReadings": [
       "wǔ"
     ],
-    "gloss": "five, surname",
+    "gloss": "five",
     "radical": "二",
     "decomposition": "⿴二？",
     "components": [
@@ -3436,7 +3436,7 @@
       "parts": [
         {
           "part": "五",
-          "meaning": "X between bars",
+          "meaning": "a zigzag between two bars",
           "role": "shape"
         }
       ],
@@ -3466,7 +3466,7 @@
     "wordReadings": [
       "bā"
     ],
-    "gloss": "eight, all around, all sides",
+    "gloss": "eight",
     "radical": "八",
     "decomposition": "？",
     "components": [],
@@ -3560,7 +3560,7 @@
     "wordReadings": [
       "bǎi"
     ],
-    "gloss": "one hundred, numerous, many",
+    "gloss": "hundred",
     "radical": "白",
     "decomposition": "⿱一白",
     "components": [
@@ -3639,11 +3639,11 @@
       "parts": [
         {
           "part": "七",
-          "meaning": "hooked cross",
+          "meaning": "a cut with a hooked tail",
           "role": "shape"
         }
       ],
-      "story": "七 looks like an upside-down 7 with a line through it — seven 七.",
+      "story": "A cut with a hooked tail: turn it upside down and it's a 7 with a line through it — seven 七.",
       "sound": "q is like the ch in 'cheese': qī sounds like 'chee', high and level.",
       "origin": null
     },
@@ -3667,7 +3667,7 @@
     "wordReadings": [
       "qiān"
     ],
-    "gloss": "thousand, many, numerous",
+    "gloss": "thousand",
     "radical": "十",
     "decomposition": "⿱丿十",
     "components": [
@@ -3722,7 +3722,7 @@
     "wordReadings": [
       "shí"
     ],
-    "gloss": "ten, tenth, complete",
+    "gloss": "ten",
     "radical": "十",
     "decomposition": "⿻一丨",
     "components": [
@@ -3771,7 +3771,7 @@
     "wordReadings": [
       "jǐ"
     ],
-    "gloss": "small table, how many, a few",
+    "gloss": "how many; a few",
     "radical": "几",
     "decomposition": "⿰丿乙",
     "components": [
@@ -3820,7 +3820,7 @@
     "wordReadings": [
       "nián"
     ],
-    "gloss": "year, anniversary, a person's age",
+    "gloss": "year",
     "radical": "干",
     "decomposition": "⿻干？",
     "components": [
@@ -3875,7 +3875,7 @@
     "wordReadings": [
       "jīn"
     ],
-    "gloss": "modern, current, today",
+    "gloss": "now; today; this (year)",
     "radical": "人",
     "decomposition": "⿱人？",
     "components": [
@@ -3896,7 +3896,7 @@
       "parts": [
         {
           "part": "人",
-          "meaning": "roof",
+          "meaning": "person, here a roof",
           "role": "shape"
         }
       ],
@@ -3926,7 +3926,7 @@
     "wordReadings": [
       "bàn"
     ],
-    "gloss": "half, semi-, incomplete",
+    "gloss": "half",
     "radical": "十",
     "decomposition": "⿻丷牛",
     "components": [
@@ -3985,7 +3985,7 @@
       "gè",
       "ge"
     ],
-    "gloss": "this, that, single",
+    "gloss": "measure word for people and most things",
     "radical": "丨",
     "decomposition": "⿱人丨",
     "components": [
@@ -4043,7 +4043,7 @@
     "wordReadings": [
       "liǎng"
     ],
-    "gloss": "two, both, pair",
+    "gloss": "two (before a measure word)",
     "radical": "一",
     "decomposition": "⿱一⿻冂从",
     "components": [
@@ -4079,7 +4079,7 @@
           "role": "meaning"
         }
       ],
-      "story": "Two people 从 squeezed into one 一 cart 冂 — both 两 of them.",
+      "story": "Two people 从 squeezed into one 一 cart 冂 — two 两 of them.",
       "sound": "",
       "origin": "ideographic"
     },
@@ -4110,7 +4110,7 @@
       "shao",
       "shǎo"
     ],
-    "gloss": "few, little, less",
+    "gloss": "few; little",
     "radical": "小",
     "decomposition": "⿱小丿",
     "components": [
@@ -4167,7 +4167,7 @@
     "wordReadings": [
       "duō"
     ],
-    "gloss": "much, many, multi-",
+    "gloss": "many; much",
     "radical": "夕",
     "decomposition": "⿱夕夕",
     "components": [
@@ -4226,7 +4226,7 @@
     "wordReadings": [
       "suì"
     ],
-    "gloss": "year, years old, age",
+    "gloss": "years old",
     "radical": "山",
     "decomposition": "⿱山夕",
     "components": [
@@ -4284,7 +4284,7 @@
     "wordReadings": [
       "jiě"
     ],
-    "gloss": "elder sister, miss, young lady",
+    "gloss": "older sister",
     "radical": "女",
     "decomposition": "⿰女且",
     "components": [
@@ -4344,7 +4344,7 @@
     "wordReadings": [
       "bà"
     ],
-    "gloss": "father, papa",
+    "gloss": "dad; father",
     "radical": "父",
     "decomposition": "⿱父巴",
     "components": [
@@ -4404,7 +4404,7 @@
     "wordReadings": [
       "gē"
     ],
-    "gloss": "elder brother",
+    "gloss": "older brother",
     "radical": "口",
     "decomposition": "⿱可可",
     "components": [
@@ -4466,7 +4466,7 @@
     "wordReadings": [
       "mā"
     ],
-    "gloss": "mother, mama",
+    "gloss": "mum; mother",
     "radical": "女",
     "decomposition": "⿰女马",
     "components": [
@@ -4524,7 +4524,7 @@
     "wordReadings": [
       "de"
     ],
-    "gloss": "aim, goal, of",
+    "gloss": "links a describer to a noun ('s, of)",
     "radical": "白",
     "decomposition": "⿰白勺",
     "components": [
@@ -4585,7 +4585,7 @@
     "wordReadings": [
       "kǒu"
     ],
-    "gloss": "mouth, entrance, gate",
+    "gloss": "mouth; measure word for family members",
     "radical": "口",
     "decomposition": "⿱冂一",
     "components": [
@@ -4635,7 +4635,7 @@
     "wordReadings": [
       "hé"
     ],
-    "gloss": "harmony, peace, calm",
+    "gloss": "and; with",
     "radical": "口",
     "decomposition": "⿰禾口",
     "components": [
@@ -4665,7 +4665,7 @@
           "role": "meaning"
         }
       ],
-      "story": "Grain 禾 for every mouth 口 — you and 和 me, sharing in peace.",
+      "story": "Grain 禾 for every mouth 口 — you and 和 me, sharing dinner.",
       "sound": "禾 hé gives the sound: hé, like a surprised 'huh?'",
       "origin": "pictophonetic"
     },
@@ -4755,7 +4755,7 @@
     "wordReadings": [
       "dì"
     ],
-    "gloss": "young brother, junior",
+    "gloss": "younger brother",
     "radical": "弓",
     "decomposition": "⿱丷⿻弓？",
     "components": [
@@ -4815,7 +4815,7 @@
     "wordReadings": [
       "yǒu"
     ],
-    "gloss": "to have, to own, to possess",
+    "gloss": "to have; there is, there are",
     "radical": "月",
     "decomposition": "⿸？月",
     "components": [
@@ -4844,11 +4844,11 @@
         },
         {
           "part": "月",
-          "meaning": "meat",
-          "role": "meaning"
+          "meaning": "moon",
+          "role": "shape"
         }
       ],
-      "story": "A hand 𠂇 holding a juicy piece of meat 月 — I have 有 dinner!",
+      "story": "A hand 𠂇 reaches up and holds the moon 月: I have 有 it!",
       "sound": "Sounds like 'yo', dipping — not English 'you'. Same sound as 友 (friend).",
       "origin": "pictophonetic"
     },
@@ -4876,7 +4876,7 @@
     "wordReadings": [
       "nǚ"
     ],
-    "gloss": "woman, girl, female",
+    "gloss": "female; woman",
     "radical": "女",
     "decomposition": "？",
     "components": [],
@@ -4925,7 +4925,7 @@
     "wordReadings": [
       "hái"
     ],
-    "gloss": "baby, child, children",
+    "gloss": "child; kid",
     "radical": "子",
     "decomposition": "⿰子亥",
     "components": [
@@ -4986,7 +4986,7 @@
     "wordReadings": [
       "dōu"
     ],
-    "gloss": "all, each, entirely",
+    "gloss": "all; both",
     "radical": "阝",
     "decomposition": "⿰者阝",
     "components": [
@@ -5048,7 +5048,7 @@
     "wordReadings": [
       "nán"
     ],
-    "gloss": "man, boy, male",
+    "gloss": "male; man",
     "radical": "田",
     "decomposition": "⿱田力",
     "components": [
@@ -5109,7 +5109,7 @@
       "ér",
       "r"
     ],
-    "gloss": "son, child",
+    "gloss": "son; child; or just an r sound",
     "radical": "儿",
     "decomposition": "⿰丿乚",
     "components": [
@@ -5166,7 +5166,7 @@
     "wordReadings": [
       "yě"
     ],
-    "gloss": "also, too",
+    "gloss": "also; too",
     "radical": "乚",
     "decomposition": "⿻？乚",
     "components": [
@@ -5215,7 +5215,7 @@
     "wordReadings": [
       "zi"
     ],
-    "gloss": "son, child, seed",
+    "gloss": "child; or just a noun ending",
     "radical": "子",
     "decomposition": "⿻了一",
     "components": [
@@ -5242,11 +5242,11 @@
       "parts": [
         {
           "part": "子",
-          "meaning": "picture of a swaddled baby",
+          "meaning": "picture of a small child, wrapped up",
           "role": "meaning"
         }
       ],
-      "story": "A baby 子 wrapped up tight: big head, arms out, legs bundled away.",
+      "story": "A small child 子 wrapped up tight: big head, arms out, legs bundled away.",
       "sound": "z is like the ds in 'reads', plus a buzz. In 孩子 and 儿子 it's light: zi.",
       "origin": "pictographic"
     },
@@ -5394,7 +5394,7 @@
     "wordReadings": [
       "tā"
     ],
-    "gloss": "it, other",
+    "gloss": "it",
     "radical": "宀",
     "decomposition": "⿱宀匕",
     "components": [
@@ -5452,7 +5452,7 @@
     "wordReadings": [
       "zhī"
     ],
-    "gloss": "only, merely, just",
+    "gloss": "measure word for animals",
     "radical": "口",
     "decomposition": "⿱口八",
     "components": [
@@ -5478,7 +5478,7 @@
         },
         {
           "part": "八",
-          "meaning": "legs",
+          "meaning": "eight, here legs",
           "role": "shape"
         }
       ],
@@ -5509,7 +5509,7 @@
     "wordReadings": [
       "rì"
     ],
-    "gloss": "sun, day, daytime",
+    "gloss": "day; date; sun",
     "radical": "日",
     "decomposition": "⿴口一",
     "components": [
@@ -5561,7 +5561,7 @@
     "wordReadings": [
       "hào"
     ],
-    "gloss": "mark, sign, symbol",
+    "gloss": "number; date (day of the month)",
     "radical": "口",
     "decomposition": "⿱口丂",
     "components": [
@@ -5618,7 +5618,7 @@
     "wordReadings": [
       "míng"
     ],
-    "gloss": "bright, clear, to explain",
+    "gloss": "next (day, year); bright",
     "radical": "日",
     "decomposition": "⿰日月",
     "components": [
@@ -5679,7 +5679,7 @@
     "wordReadings": [
       "tiān"
     ],
-    "gloss": "sky, heaven, god",
+    "gloss": "day; sky",
     "radical": "大",
     "decomposition": "⿱一大",
     "components": [
@@ -5706,8 +5706,8 @@
       "parts": [
         {
           "part": "一",
-          "meaning": "sky",
-          "role": "meaning"
+          "meaning": "one, here the sky",
+          "role": "shape"
         },
         {
           "part": "大",
@@ -5741,7 +5741,7 @@
     "wordReadings": [
       "zuó"
     ],
-    "gloss": "yesterday, formerly, in the past",
+    "gloss": "yesterday",
     "radical": "日",
     "decomposition": "⿰日乍",
     "components": [
@@ -5802,7 +5802,7 @@
     "wordReadings": [
       "yuè"
     ],
-    "gloss": "moon, month",
+    "gloss": "month; moon",
     "radical": "月",
     "decomposition": "⿵冂二",
     "components": [
@@ -5853,7 +5853,7 @@
     "wordReadings": [
       "qī"
     ],
-    "gloss": "a period of time, date, time",
+    "gloss": "period of time",
     "radical": "月",
     "decomposition": "⿰其月",
     "components": [
@@ -5919,7 +5919,7 @@
     "wordReadings": [
       "hou"
     ],
-    "gloss": "to wait, to expect, to visit",
+    "gloss": "time; to wait",
     "radical": "亻",
     "decomposition": "⿰亻矦",
     "components": [
@@ -5981,7 +5981,7 @@
     "wordReadings": [
       "shí"
     ],
-    "gloss": "time, season, period",
+    "gloss": "time; hour",
     "radical": "日",
     "decomposition": "⿰日寸",
     "components": [
@@ -6042,7 +6042,7 @@
     "wordReadings": [
       "dì"
     ],
-    "gloss": "sequence, number, grade",
+    "gloss": "makes first, second, third…",
     "radical": "⺮",
     "decomposition": "⿱⺮弟",
     "components": [
@@ -6105,7 +6105,7 @@
     "wordReadings": [
       "xīng"
     ],
-    "gloss": "star, planet, a point of light",
+    "gloss": "star",
     "radical": "日",
     "decomposition": "⿱日生",
     "components": [
@@ -6168,7 +6168,7 @@
     "wordReadings": [
       "qù"
     ],
-    "gloss": "to go away, to leave, to depart",
+    "gloss": "to go; last (year)",
     "radical": "厶",
     "decomposition": "⿱土厶",
     "components": [
@@ -6227,7 +6227,7 @@
       "shàng",
       "shang"
     ],
-    "gloss": "above, on top, superior",
+    "gloss": "on; up; above; last (month)",
     "radical": "一",
     "decomposition": "⿱⺊一",
     "components": [
@@ -6283,7 +6283,7 @@
     "wordReadings": [
       "xià"
     ],
-    "gloss": "below, underneath, inferior",
+    "gloss": "down; under; next (month)",
     "radical": "一",
     "decomposition": "⿱一卜",
     "components": [
@@ -6338,7 +6338,7 @@
     "wordReadings": [
       "wǎn"
     ],
-    "gloss": "night, evening, late",
+    "gloss": "late; evening",
     "radical": "日",
     "decomposition": "⿰日免",
     "components": [
@@ -6403,7 +6403,7 @@
     "wordReadings": [
       "wǔ"
     ],
-    "gloss": "noon, 7th terrestrial branch",
+    "gloss": "noon; midday",
     "radical": "十",
     "decomposition": "⿻丿干",
     "components": [
@@ -6462,7 +6462,7 @@
     "wordReadings": [
       "zǎo"
     ],
-    "gloss": "early, soon, morning",
+    "gloss": "early; morning",
     "radical": "日",
     "decomposition": "⿱日十",
     "components": [
@@ -6490,8 +6490,8 @@
         },
         {
           "part": "十",
-          "meaning": "first rays",
-          "role": "meaning"
+          "meaning": "ten, here the first rays",
+          "role": "shape"
         }
       ],
       "story": "The sun 日 sending its first rays 十 over the hill — early 早 morning.",
@@ -6522,7 +6522,7 @@
     "wordReadings": [
       "fēn"
     ],
-    "gloss": "to divide, to allocate, fraction",
+    "gloss": "minute; cent; to divide",
     "radical": "刀",
     "decomposition": "⿱八刀",
     "components": [
@@ -6544,8 +6544,8 @@
       "parts": [
         {
           "part": "八",
-          "meaning": "split",
-          "role": "meaning"
+          "meaning": "eight, here a split",
+          "role": "shape"
         },
         {
           "part": "刀",
@@ -6579,7 +6579,7 @@
     "wordReadings": [
       "diǎn"
     ],
-    "gloss": "dot, point, speck",
+    "gloss": "o'clock; dot; a bit",
     "radical": "灬",
     "decomposition": "⿱占灬",
     "components": [
@@ -6642,7 +6642,7 @@
     "wordReadings": [
       "xiàn"
     ],
-    "gloss": "to appear, to manifest, current",
+    "gloss": "now; to appear",
     "radical": "王",
     "decomposition": "⿰王见",
     "components": [
@@ -6702,7 +6702,7 @@
     "wordReadings": [
       "zhōng"
     ],
-    "gloss": "clock, bell",
+    "gloss": "clock; bell",
     "radical": "钅",
     "decomposition": "⿰钅中",
     "components": [
@@ -6763,7 +6763,7 @@
     "wordReadings": [
       "zài"
     ],
-    "gloss": "at, in, on",
+    "gloss": "at; in; (doing something) now",
     "radical": "土",
     "decomposition": "⿸才土",
     "components": [
@@ -6825,7 +6825,7 @@
       "jué",
       "jiào"
     ],
-    "gloss": "conscious, to nap, to sleep",
+    "gloss": "to feel (jué); sleep (jiào)",
     "radical": "见",
     "decomposition": "⿳⺍冖见",
     "components": [
@@ -6894,7 +6894,7 @@
     "wordReadings": [
       "chuáng"
     ],
-    "gloss": "bed, couch, framework",
+    "gloss": "bed",
     "radical": "广",
     "decomposition": "⿸广木",
     "components": [
@@ -6953,7 +6953,7 @@
     "wordReadings": [
       "shuì"
     ],
-    "gloss": "to sleep, to doze",
+    "gloss": "to sleep",
     "radical": "目",
     "decomposition": "⿰目垂",
     "components": [
@@ -7019,7 +7019,7 @@
     "wordReadings": [
       "bān"
     ],
-    "gloss": "class, squad, team",
+    "gloss": "work shift; class",
     "radical": "王",
     "decomposition": "⿲王刂王",
     "components": [
@@ -7089,7 +7089,7 @@
     "wordReadings": [
       "gōng"
     ],
-    "gloss": "labor, work, laborer",
+    "gloss": "work",
     "radical": "工",
     "decomposition": "⿱一丄",
     "components": [
@@ -7114,7 +7114,7 @@
           "role": "meaning"
         }
       ],
-      "story": "工 looks like a steel I-beam — the stuff of hard work 工作.",
+      "story": "工 is a builder's tool, one bar joining two — made for hard work 工作.",
       "sound": "Say 'goong' (oo as in 'book'), high and level — not quite 'gong'.",
       "origin": "pictographic"
     },
@@ -7139,7 +7139,7 @@
     "wordReadings": [
       "gōng"
     ],
-    "gloss": "fair, equitable, public",
+    "gloss": "public; shared",
     "radical": "八",
     "decomposition": "⿱八厶",
     "components": [
@@ -7160,8 +7160,8 @@
       "parts": [
         {
           "part": "八",
-          "meaning": "split open",
-          "role": "meaning"
+          "meaning": "eight, here split open",
+          "role": "shape"
         },
         {
           "part": "厶",
@@ -7195,7 +7195,7 @@
     "wordReadings": [
       "máng"
     ],
-    "gloss": "busy, hurried, pressed for time",
+    "gloss": "busy",
     "radical": "忄",
     "decomposition": "⿰忄亡",
     "components": [
@@ -7253,7 +7253,7 @@
     "wordReadings": [
       "sī"
     ],
-    "gloss": "to take charge of, to control, to manage",
+    "gloss": "to manage; to run (a company)",
     "radical": "口",
     "decomposition": "⿹？口",
     "components": [
@@ -7304,7 +7304,7 @@
     "wordReadings": [
       "zuò"
     ],
-    "gloss": "to make, to write, to compose",
+    "gloss": "work; to create",
     "radical": "亻",
     "decomposition": "⿰亻乍",
     "components": [
@@ -7334,7 +7334,7 @@
           "role": "sound"
         }
       ],
-      "story": "A person 亻 suddenly 乍 gets an idea and starts to make 作 it — work 工作!",
+      "story": "A person 亻 suddenly 乍 gets an idea and starts to create 作 it — work 工作!",
       "sound": "z is like the ds in 'reads': zuò sounds like 'dzwaw', falling. Same sound part 乍 as 昨 zuó.",
       "origin": "ideographic"
     },
@@ -7363,7 +7363,7 @@
     "wordReadings": [
       "chá"
     ],
-    "gloss": "tea, tea leaves, tea plant",
+    "gloss": "tea",
     "radical": "艹",
     "decomposition": "⿱艹⿱人木",
     "components": [
@@ -7431,7 +7431,7 @@
     "wordReadings": [
       "chī"
     ],
-    "gloss": "to eat, to drink, to suffer",
+    "gloss": "to eat",
     "radical": "口",
     "decomposition": "⿰口乞",
     "components": [
@@ -7490,7 +7490,7 @@
     "wordReadings": [
       "hē"
     ],
-    "gloss": "to drink, to shout, to call out",
+    "gloss": "to drink",
     "radical": "口",
     "decomposition": "⿰口曷",
     "components": [
@@ -7554,7 +7554,7 @@
     "wordReadings": [
       "shuǐ"
     ],
-    "gloss": "water, liquid, lotion",
+    "gloss": "water",
     "radical": "水",
     "decomposition": "⿻亅？",
     "components": [
@@ -7605,7 +7605,7 @@
     "wordReadings": [
       "yào"
     ],
-    "gloss": "essential, necessary, to ask for",
+    "gloss": "to want; to need; will",
     "radical": "覀",
     "decomposition": "⿱覀女",
     "components": [
@@ -7667,7 +7667,7 @@
     "wordReadings": [
       "xiǎng"
     ],
-    "gloss": "to believe, to wish for, to consider",
+    "gloss": "to want to; to think; to miss",
     "radical": "心",
     "decomposition": "⿱相心",
     "components": [
@@ -7697,7 +7697,7 @@
           "role": "meaning"
         }
       ],
-      "story": "Two hearts 心 set on each other 相 — they think of 想 and miss each other all day.",
+      "story": "They keep each other 相 in the heart 心: they think of 想 and miss each other all day.",
       "sound": "相 xiāng gives the sound: xiǎng, low and dipping.",
       "origin": "pictophonetic"
     },
@@ -7732,7 +7732,7 @@
     "wordReadings": [
       "fàn"
     ],
-    "gloss": "meal, food, cooked rice",
+    "gloss": "meal; cooked rice",
     "radical": "饣",
     "decomposition": "⿰饣反",
     "components": [
@@ -7797,7 +7797,7 @@
     "wordReadings": [
       "bāo"
     ],
-    "gloss": "wrap, pack, bundle",
+    "gloss": "to wrap",
     "radical": "勹",
     "decomposition": "⿹勹巳",
     "components": [
@@ -7855,7 +7855,7 @@
     "wordReadings": [
       "cài"
     ],
-    "gloss": "vegetables, order, dish",
+    "gloss": "dish (of food); vegetable",
     "radical": "艹",
     "decomposition": "⿱艹采",
     "components": [
@@ -7918,7 +7918,7 @@
     "wordReadings": [
       "mǐ"
     ],
-    "gloss": "rice, millet, grain",
+    "gloss": "rice (uncooked)",
     "radical": "米",
     "decomposition": "⿻丷木",
     "components": [
@@ -7976,7 +7976,7 @@
     "wordReadings": [
       "miàn"
     ],
-    "gloss": "face, surface, side",
+    "gloss": "flour; face",
     "radical": "面",
     "decomposition": "⿱？？",
     "components": [],
@@ -8029,7 +8029,7 @@
     "wordReadings": [
       "tiáo"
     ],
-    "gloss": "clause, condition, string",
+    "gloss": "long thin strip",
     "radical": "木",
     "decomposition": "⿱夂木",
     "components": [
@@ -8088,7 +8088,7 @@
     "wordReadings": [
       "jiǎo"
     ],
-    "gloss": "stuffed dumplings",
+    "gloss": "dumpling",
     "radical": "饣",
     "decomposition": "⿰饣交",
     "components": [
@@ -8149,7 +8149,7 @@
     "wordReadings": [
       "niú"
     ],
-    "gloss": "ox, cow, bull",
+    "gloss": "cow; ox",
     "radical": "牛",
     "decomposition": "？",
     "components": [],
@@ -8196,7 +8196,7 @@
     "wordReadings": [
       "píng"
     ],
-    "gloss": "apple, duckweed, Artemisia",
+    "gloss": "apple",
     "radical": "艹",
     "decomposition": "⿱艹平",
     "components": [
@@ -8256,7 +8256,7 @@
     "wordReadings": [
       "bēi"
     ],
-    "gloss": "cup, glass, measure word for liquids",
+    "gloss": "cup; glass",
     "radical": "木",
     "decomposition": "⿰木不",
     "components": [
@@ -8316,7 +8316,7 @@
     "wordReadings": [
       "guǒ"
     ],
-    "gloss": "fruit, nut, result",
+    "gloss": "fruit",
     "radical": "木",
     "decomposition": "⿱田木",
     "components": [
@@ -8499,7 +8499,7 @@
     "wordReadings": [
       "nǎi"
     ],
-    "gloss": "milk, breasts, nurse",
+    "gloss": "milk",
     "radical": "女",
     "decomposition": "⿰女乃",
     "components": [
@@ -8556,7 +8556,7 @@
     "wordReadings": [
       "ba"
     ],
-    "gloss": "emphatic final particle",
+    "gloss": "suggests (let's…) or checks (right?)",
     "radical": "口",
     "decomposition": "⿰口巴",
     "components": [
@@ -8615,7 +8615,7 @@
     "wordReadings": [
       "zuò"
     ],
-    "gloss": "to work, to make, to act",
+    "gloss": "to do; to make",
     "radical": "亻",
     "decomposition": "⿰亻故",
     "components": [
@@ -8679,7 +8679,7 @@
     "wordReadings": [
       "kuài"
     ],
-    "gloss": "piece, lump, chunk",
+    "gloss": "yuan (spoken); piece",
     "radical": "土",
     "decomposition": "⿰土夬",
     "components": [
@@ -8738,7 +8738,7 @@
     "wordReadings": [
       "qián"
     ],
-    "gloss": "money, currency, coins",
+    "gloss": "money",
     "radical": "钅",
     "decomposition": "⿰钅戋",
     "components": [
@@ -8800,7 +8800,7 @@
     "wordReadings": [
       "mǎi"
     ],
-    "gloss": "to buy, to purchase, to bribe",
+    "gloss": "to buy",
     "radical": "大",
     "decomposition": "⿱乛头",
     "components": [
@@ -8858,7 +8858,7 @@
     "wordReadings": [
       "mài"
     ],
-    "gloss": "to sell, to betray, to show off",
+    "gloss": "to sell",
     "radical": "十",
     "decomposition": "⿱十买",
     "components": [
@@ -8918,7 +8918,7 @@
     "wordReadings": [
       "dōng"
     ],
-    "gloss": "east, eastern, eastward",
+    "gloss": "east",
     "radical": "一",
     "decomposition": "⿻七小",
     "components": [
@@ -8975,7 +8975,7 @@
     "wordReadings": [
       "xi"
     ],
-    "gloss": "west, western, westward",
+    "gloss": "west",
     "radical": "西",
     "decomposition": "⿻兀囗",
     "components": [
@@ -9033,7 +9033,7 @@
     "wordReadings": [
       "yuán"
     ],
-    "gloss": "first, dollar, origin",
+    "gloss": "yuan (unit of money)",
     "radical": "儿",
     "decomposition": "⿱二儿",
     "components": [
@@ -9059,7 +9059,7 @@
         },
         {
           "part": "儿",
-          "meaning": "walking legs",
+          "meaning": "son, here walking legs",
           "role": "shape"
         }
       ],
@@ -9089,7 +9089,7 @@
     "wordReadings": [
       "gěi"
     ],
-    "gloss": "to give, to lend, for",
+    "gloss": "to give; for (someone)",
     "radical": "纟",
     "decomposition": "⿰纟合",
     "components": [
@@ -9150,7 +9150,7 @@
     "wordReadings": [
       "pián"
     ],
-    "gloss": "easy, convenient, expedient",
+    "gloss": "cheap (in piányi); convenient (biàn)",
     "radical": "亻",
     "decomposition": "⿰亻更",
     "components": [
@@ -9211,7 +9211,7 @@
     "wordReadings": [
       "guì"
     ],
-    "gloss": "expensive, costly, valuable",
+    "gloss": "expensive",
     "radical": "贝",
     "decomposition": "⿱⿱中一贝",
     "components": [
@@ -9238,7 +9238,7 @@
         },
         {
           "part": "一",
-          "meaning": "stand",
+          "meaning": "one, here a stand",
           "role": "shape"
         },
         {
@@ -9279,7 +9279,7 @@
     "wordReadings": [
       "yi"
     ],
-    "gloss": "fitting, proper, right",
+    "gloss": "cheap (in piányi)",
     "radical": "宀",
     "decomposition": "⿱宀且",
     "components": [
@@ -9339,7 +9339,7 @@
     "wordReadings": [
       "chāo"
     ],
-    "gloss": "to jump over, to leap over, to overtake",
+    "gloss": "super; to overtake",
     "radical": "走",
     "decomposition": "⿺走召",
     "components": [
@@ -9403,7 +9403,7 @@
     "wordReadings": [
       "shāng"
     ],
-    "gloss": "commerce, business, trade",
+    "gloss": "trade; business",
     "radical": "口",
     "decomposition": "⿱⿱亠丷冏",
     "components": [
@@ -9473,7 +9473,7 @@
     "wordReadings": [
       "shì"
     ],
-    "gloss": "city, town, market",
+    "gloss": "market",
     "radical": "巾",
     "decomposition": "⿱亠巾",
     "components": [
@@ -9530,7 +9530,7 @@
     "wordReadings": [
       "tài"
     ],
-    "gloss": "very, too much, big",
+    "gloss": "too (much); so…!",
     "radical": "大",
     "decomposition": "⿵大丶",
     "components": [
@@ -9586,7 +9586,7 @@
     "wordReadings": [
       "diàn"
     ],
-    "gloss": "shop, store, inn",
+    "gloss": "shop; store",
     "radical": "广",
     "decomposition": "⿸广占",
     "components": [
@@ -9649,7 +9649,7 @@
     "wordReadings": [
       "běn"
     ],
-    "gloss": "root, origin, source",
+    "gloss": "measure word for books; root",
     "radical": "木",
     "decomposition": "⿻木一",
     "components": [
@@ -9675,8 +9675,8 @@
         },
         {
           "part": "一",
-          "meaning": "line",
-          "role": "meaning"
+          "meaning": "one, here a line",
+          "role": "shape"
         }
       ],
       "story": "A tree 木 with a line 一 marking its root 本 — trees become books, counted with 本.",
@@ -9706,7 +9706,7 @@
     "wordReadings": [
       "shū"
     ],
-    "gloss": "book, letter, document",
+    "gloss": "book",
     "radical": "丨",
     "decomposition": "⿻？丨",
     "components": [
@@ -9758,7 +9758,7 @@
     "wordReadings": [
       "xīn"
     ],
-    "gloss": "new, recent, fresh",
+    "gloss": "new",
     "radical": "斤",
     "decomposition": "⿰亲斤",
     "components": [
@@ -9823,7 +9823,7 @@
     "wordReadings": [
       "xiē"
     ],
-    "gloss": "little, few, rather",
+    "gloss": "some; a few",
     "radical": "二",
     "decomposition": "⿱此二",
     "components": [
@@ -9888,7 +9888,7 @@
     "wordReadings": [
       "kàn"
     ],
-    "gloss": "to look, to see, to examine",
+    "gloss": "to look; to watch; to read",
     "radical": "目",
     "decomposition": "⿱手目",
     "components": [
@@ -9952,7 +9952,7 @@
     "wordReadings": [
       "piào"
     ],
-    "gloss": "to drift, to float, to be tossed about",
+    "gloss": "pretty (in piàoliang)",
     "radical": "氵",
     "decomposition": "⿰氵票",
     "components": [
@@ -10018,7 +10018,7 @@
     "wordReadings": [
       "liang"
     ],
-    "gloss": "bright, brilliant, radiant",
+    "gloss": "bright; pretty (in piàoliang)",
     "radical": "亠",
     "decomposition": "⿳亠口⿱冖几",
     "components": [
@@ -10046,7 +10046,7 @@
         },
         {
           "part": "口",
-          "meaning": "glowing glass",
+          "meaning": "mouth, here glowing glass",
           "role": "shape"
         },
         {
@@ -10056,7 +10056,7 @@
         },
         {
           "part": "几",
-          "meaning": "small table",
+          "meaning": "how many, here a small table",
           "role": "shape"
         }
       ],
@@ -10093,7 +10093,7 @@
     "wordReadings": [
       "lǐ"
     ],
-    "gloss": "unit of distance equal to 0.5km, village, lane",
+    "gloss": "in; inside",
     "radical": "里",
     "decomposition": "⿱田土",
     "components": [
@@ -10155,7 +10155,7 @@
     "wordReadings": [
       "qián"
     ],
-    "gloss": "in front, forward, former",
+    "gloss": "in front; before; ago",
     "radical": "刂",
     "decomposition": "⿱⿱丷一刖",
     "components": [
@@ -10182,7 +10182,7 @@
         },
         {
           "part": "一",
-          "meaning": "deck",
+          "meaning": "one, here a deck",
           "role": "shape"
         },
         {
@@ -10223,7 +10223,7 @@
     "wordReadings": [
       "hòu"
     ],
-    "gloss": "after, behind, rear",
+    "gloss": "behind; after",
     "radical": "口",
     "decomposition": "⿸？口",
     "components": [
@@ -10275,7 +10275,7 @@
     "wordReadings": [
       "wài"
     ],
-    "gloss": "out, outside, external",
+    "gloss": "outside",
     "radical": "夕",
     "decomposition": "⿰夕卜",
     "components": [
@@ -10333,7 +10333,7 @@
     "wordReadings": [
       "fáng"
     ],
-    "gloss": "building, house, room",
+    "gloss": "room; house",
     "radical": "户",
     "decomposition": "⿸户方",
     "components": [
@@ -10394,7 +10394,7 @@
       "biān",
       "bian"
     ],
-    "gloss": "border, edge, margin",
+    "gloss": "side; edge",
     "radical": "辶",
     "decomposition": "⿺辶力",
     "components": [
@@ -10454,7 +10454,7 @@
     "wordReadings": [
       "jiān"
     ],
-    "gloss": "between, among, midpoint",
+    "gloss": "space between; room",
     "radical": "门",
     "decomposition": "⿵门日",
     "components": [
@@ -10514,7 +10514,7 @@
     "wordReadings": [
       "yǐ"
     ],
-    "gloss": "chair, seat",
+    "gloss": "chair",
     "radical": "木",
     "decomposition": "⿰木奇",
     "components": [
@@ -10578,7 +10578,7 @@
     "wordReadings": [
       "zhù"
     ],
-    "gloss": "to reside, to live at, to dwell",
+    "gloss": "to live (somewhere); to stay",
     "radical": "亻",
     "decomposition": "⿰亻主",
     "components": [
@@ -10637,7 +10637,7 @@
     "wordReadings": [
       "zhuō"
     ],
-    "gloss": "table, stand, desk",
+    "gloss": "table; desk",
     "radical": "木",
     "decomposition": "⿱卓木",
     "components": [
@@ -10699,7 +10699,7 @@
     "wordReadings": [
       "lái"
     ],
-    "gloss": "to arrive, to come, to return",
+    "gloss": "to come",
     "radical": "木",
     "decomposition": "⿻未丷",
     "components": [
@@ -10758,7 +10758,7 @@
     "wordReadings": [
       "dào"
     ],
-    "gloss": "to go to, to arrive",
+    "gloss": "to arrive; to reach",
     "radical": "刂",
     "decomposition": "⿰至刂",
     "components": [
@@ -10818,7 +10818,7 @@
     "wordReadings": [
       "huí"
     ],
-    "gloss": "to return, to turn around, a time",
+    "gloss": "to return; to go back",
     "radical": "囗",
     "decomposition": "⿴囗口",
     "components": [
@@ -10844,7 +10844,7 @@
         },
         {
           "part": "口",
-          "meaning": "inner box",
+          "meaning": "mouth, here the inner box",
           "role": "shape"
         }
       ],
@@ -10876,7 +10876,7 @@
     "wordReadings": [
       "kāi"
     ],
-    "gloss": "to open, to start, to initiate",
+    "gloss": "to open; to drive; to turn on",
     "radical": "廾",
     "decomposition": "⿱一廾",
     "components": [
@@ -10898,8 +10898,8 @@
       "parts": [
         {
           "part": "一",
-          "meaning": "latch",
-          "role": "meaning"
+          "meaning": "one, here a latch",
+          "role": "shape"
         },
         {
           "part": "廾",
@@ -10933,7 +10933,7 @@
     "wordReadings": [
       "chē"
     ],
-    "gloss": "cart, vehicle, to move in a cart",
+    "gloss": "car; vehicle",
     "radical": "车",
     "decomposition": "⿻七十",
     "components": [
@@ -10992,7 +10992,7 @@
     "wordReadings": [
       "chū"
     ],
-    "gloss": "to go out, to send out, stand",
+    "gloss": "out; to go out",
     "radical": "凵",
     "decomposition": "⿱屮凵",
     "components": [
@@ -11049,7 +11049,7 @@
     "wordReadings": [
       "zū"
     ],
-    "gloss": "to rent, to lease, tax",
+    "gloss": "to rent; to hire",
     "radical": "禾",
     "decomposition": "⿰禾且",
     "components": [
@@ -11111,7 +11111,7 @@
     "wordReadings": [
       "zuò"
     ],
-    "gloss": "seat, to sit, to ride",
+    "gloss": "to sit; to travel by (bus, plane)",
     "radical": "土",
     "decomposition": "⿻从土",
     "components": [
@@ -11170,7 +11170,7 @@
     "wordReadings": [
       "fēi"
     ],
-    "gloss": "to fly, to dart, high",
+    "gloss": "to fly",
     "radical": "飞",
     "decomposition": "⿻？？",
     "components": [],
@@ -11216,7 +11216,7 @@
     "wordReadings": [
       "huǒ"
     ],
-    "gloss": "fire, flame, to burn",
+    "gloss": "fire",
     "radical": "火",
     "decomposition": "⿻丷人",
     "components": [
@@ -11272,7 +11272,7 @@
     "wordReadings": [
       "jī"
     ],
-    "gloss": "desk, machine, moment",
+    "gloss": "machine",
     "radical": "木",
     "decomposition": "⿰木几",
     "components": [
@@ -11299,7 +11299,7 @@
         },
         {
           "part": "几",
-          "meaning": "small table (jǐ)",
+          "meaning": "how many (jǐ), here a small table",
           "role": "sound"
         }
       ],
@@ -11331,7 +11331,7 @@
     "wordReadings": [
       "zěn"
     ],
-    "gloss": "what? why? how?",
+    "gloss": "how; why",
     "radical": "心",
     "decomposition": "⿱乍心",
     "components": [
@@ -11393,7 +11393,7 @@
     "wordReadings": [
       "zhǎo"
     ],
-    "gloss": "to search for, to look for, to find",
+    "gloss": "to look for",
     "radical": "扌",
     "decomposition": "⿰扌戈",
     "components": [
@@ -11452,7 +11452,7 @@
     "wordReadings": [
       "wán"
     ],
-    "gloss": "to play with, to joke, to entertain",
+    "gloss": "to play; to have fun",
     "radical": "王",
     "decomposition": "⿰王元",
     "components": [
@@ -11513,7 +11513,7 @@
     "wordReadings": [
       "lěng"
     ],
-    "gloss": "cold, cool, lonely",
+    "gloss": "cold",
     "radical": "冫",
     "decomposition": "⿰冫令",
     "components": [
@@ -11572,7 +11572,7 @@
     "wordReadings": [
       "rè"
     ],
-    "gloss": "heat, fever, zeal",
+    "gloss": "hot",
     "radical": "灬",
     "decomposition": "⿱执灬",
     "components": [
@@ -11634,7 +11634,7 @@
     "wordReadings": [
       "yàng"
     ],
-    "gloss": "form, pattern, shape",
+    "gloss": "how it looks; shape",
     "radical": "木",
     "decomposition": "⿰木羊",
     "components": [
@@ -11696,7 +11696,7 @@
     "wordReadings": [
       "zhēn"
     ],
-    "gloss": "real, actual, true",
+    "gloss": "really; truly",
     "radical": "目",
     "decomposition": "⿱直几",
     "components": [
@@ -11722,8 +11722,8 @@
         },
         {
           "part": "几",
-          "meaning": "small table",
-          "role": "meaning"
+          "meaning": "how many, here a small table",
+          "role": "shape"
         }
       ],
       "story": "Straight 直 talk across the table 几 — really, truly 真.",
@@ -11758,7 +11758,7 @@
     "wordReadings": [
       "fēi"
     ],
-    "gloss": "not, negative, non-",
+    "gloss": "not",
     "radical": "非",
     "decomposition": "⿰？？",
     "components": [],
@@ -11809,7 +11809,7 @@
     "wordReadings": [
       "le"
     ],
-    "gloss": "clear, to finish, particle of completed action",
+    "gloss": "shows it's done, or a change",
     "radical": "亅",
     "decomposition": "⿱乛亅",
     "components": [
@@ -11863,7 +11863,7 @@
     "wordReadings": [
       "cháng"
     ],
-    "gloss": "common, general, normal",
+    "gloss": "common; usual",
     "radical": "巾",
     "decomposition": "⿱尚巾",
     "components": [
@@ -11981,7 +11981,7 @@
     "wordReadings": [
       "xuě"
     ],
-    "gloss": "snow, wipe away shame, avenge",
+    "gloss": "snow",
     "radical": "雨",
     "decomposition": "⿱雨彐",
     "components": [
@@ -12044,7 +12044,7 @@
     "wordReadings": [
       "bái"
     ],
-    "gloss": "white, clear, pure",
+    "gloss": "white; bright",
     "radical": "白",
     "decomposition": "⿻？日",
     "components": [
@@ -12100,7 +12100,7 @@
     "wordReadings": [
       "fu"
     ],
-    "gloss": "clothes, to dress, to wear",
+    "gloss": "clothes",
     "radical": "月",
     "decomposition": "⿰月⿸卩又",
     "components": [
@@ -12122,8 +12122,8 @@
       "parts": [
         {
           "part": "月",
-          "meaning": "coat",
-          "role": "meaning"
+          "meaning": "moon",
+          "role": "shape"
         },
         {
           "part": "卩",
@@ -12136,7 +12136,7 @@
           "role": "meaning"
         }
       ],
-      "story": "A kneeling person 卩 uses a hand 又 to pull on a coat 月 — clothes 衣服.",
+      "story": "By the light of the moon 月, a kneeling person 卩 uses a hand 又 to pull on clothes 衣服.",
       "sound": "fú is a bit like “foo”, rising.",
       "origin": "ideographic"
     },
@@ -12167,7 +12167,7 @@
     "wordReadings": [
       "chuān"
     ],
-    "gloss": "to drill, to pierce, to dress",
+    "gloss": "to wear; to put on (clothes)",
     "radical": "穴",
     "decomposition": "⿱穴牙",
     "components": [
@@ -12228,7 +12228,7 @@
     "wordReadings": [
       "de"
     ],
-    "gloss": "to obtain, to get, to acquire",
+    "gloss": "to get",
     "radical": "彳",
     "decomposition": "⿰彳⿱旦寸",
     "components": [
@@ -12298,7 +12298,7 @@
     "wordReadings": [
       "jiàn"
     ],
-    "gloss": "item, matter, component",
+    "gloss": "measure word for clothes; item",
     "radical": "亻",
     "decomposition": "⿰亻牛",
     "components": [
@@ -12356,7 +12356,7 @@
     "wordReadings": [
       "yī"
     ],
-    "gloss": "cloth, clothes, apparel",
+    "gloss": "clothes",
     "radical": "衣",
     "decomposition": "⿱亠？",
     "components": [
@@ -12408,7 +12408,7 @@
     "wordReadings": [
       "xiào"
     ],
-    "gloss": "school, military field officer",
+    "gloss": "school",
     "radical": "木",
     "decomposition": "⿰木交",
     "components": [
@@ -12470,7 +12470,7 @@
     "wordReadings": [
       "kè"
     ],
-    "gloss": "subject, lesson, course",
+    "gloss": "lesson; class",
     "radical": "讠",
     "decomposition": "⿰讠果",
     "components": [
@@ -12534,7 +12534,7 @@
     "wordReadings": [
       "xí"
     ],
-    "gloss": "to study, to practice, habit",
+    "gloss": "to practise; to study",
     "radical": "冫",
     "decomposition": "⿹？冫",
     "components": [
@@ -12583,7 +12583,7 @@
     "wordReadings": [
       "hàn"
     ],
-    "gloss": "Chinese people, Chinese language",
+    "gloss": "Chinese; the Han people",
     "radical": "氵",
     "decomposition": "⿰氵又",
     "components": [
@@ -12641,7 +12641,7 @@
     "wordReadings": [
       "xiě"
     ],
-    "gloss": "to write, to draw, to sketch",
+    "gloss": "to write",
     "radical": "冖",
     "decomposition": "⿱冖与",
     "components": [
@@ -12698,7 +12698,7 @@
     "wordReadings": [
       "yǔ"
     ],
-    "gloss": "words, language, saying",
+    "gloss": "language",
     "radical": "讠",
     "decomposition": "⿰讠吾",
     "components": [
@@ -12759,7 +12759,7 @@
     "wordReadings": [
       "wén"
     ],
-    "gloss": "culture, literature, writing",
+    "gloss": "writing; language",
     "radical": "文",
     "decomposition": "⿱亠乂",
     "components": [
@@ -12815,7 +12815,7 @@
     "wordReadings": [
       "huà"
     ],
-    "gloss": "talk, speech, language",
+    "gloss": "words; talk",
     "radical": "讠",
     "decomposition": "⿰讠舌",
     "components": [
@@ -12877,7 +12877,7 @@
     "wordReadings": [
       "huì"
     ],
-    "gloss": "to assemble, to meet, meeting",
+    "gloss": "can (know how to); will",
     "radical": "人",
     "decomposition": "⿱人云",
     "components": [
@@ -12907,7 +12907,7 @@
           "role": "meaning"
         }
       ],
-      "story": "People 人 gather and say 云 their piece — a meeting 会; once you've learned it, you can 会 do it.",
+      "story": "People 人 say 云 you've learned it well: you can 会 do it.",
       "sound": "huì is h + “way”, falling — like 回 huí, but falling.",
       "origin": "ideographic"
     },
@@ -12935,7 +12935,7 @@
     "wordReadings": [
       "dú"
     ],
-    "gloss": "to study, to learn, to read",
+    "gloss": "to read (aloud); to study",
     "radical": "讠",
     "decomposition": "⿰讠卖",
     "components": [
@@ -12998,7 +12998,7 @@
     "wordReadings": [
       "shuō"
     ],
-    "gloss": "to speak, to say, to scold",
+    "gloss": "to speak; to say",
     "radical": "讠",
     "decomposition": "⿰讠兑",
     "components": [
@@ -13060,7 +13060,7 @@
     "wordReadings": [
       "ài"
     ],
-    "gloss": "to love, to like, to be fond of",
+    "gloss": "to love",
     "radical": "爫",
     "decomposition": "⿱⿱爫冖友",
     "components": [
@@ -13129,7 +13129,7 @@
     "wordReadings": [
       "huan"
     ],
-    "gloss": "happy, glad, joyful",
+    "gloss": "happy; joyful",
     "radical": "欠",
     "decomposition": "⿰又欠",
     "components": [
@@ -13187,7 +13187,7 @@
     "wordReadings": [
       "shì"
     ],
-    "gloss": "to look at, to inspect, to observe",
+    "gloss": "to watch; to look at",
     "radical": "见",
     "decomposition": "⿰礻见",
     "components": [
@@ -13247,7 +13247,7 @@
     "wordReadings": [
       "diàn"
     ],
-    "gloss": "electricity, electric, lightning",
+    "gloss": "electric; electricity",
     "radical": "曰",
     "decomposition": "⿻曰乚",
     "components": [
@@ -13309,7 +13309,7 @@
     "wordReadings": [
       "xǐ"
     ],
-    "gloss": "to love, to enjoy, to be happy",
+    "gloss": "to like; happy",
     "radical": "口",
     "decomposition": "⿱壴口",
     "components": [
@@ -13373,7 +13373,7 @@
     "wordReadings": [
       "yǐng"
     ],
-    "gloss": "shadow, image, reflection",
+    "gloss": "film; shadow",
     "radical": "彡",
     "decomposition": "⿰景彡",
     "components": [
@@ -13441,7 +13441,7 @@
     "wordReadings": [
       "yuàn"
     ],
-    "gloss": "court, yard, courtyard",
+    "gloss": "public building; courtyard",
     "radical": "阝",
     "decomposition": "⿰阝完",
     "components": [
@@ -13503,7 +13503,7 @@
     "wordReadings": [
       "gē"
     ],
-    "gloss": "song, lyrics, to sing",
+    "gloss": "song",
     "radical": "欠",
     "decomposition": "⿰哥欠",
     "components": [
@@ -13569,7 +13569,7 @@
     "wordReadings": [
       "chàng"
     ],
-    "gloss": "to sing, to chant, to call",
+    "gloss": "to sing",
     "radical": "口",
     "decomposition": "⿰口昌",
     "components": [
@@ -13632,7 +13632,7 @@
     "wordReadings": [
       "tīng"
     ],
-    "gloss": "to hear, to listen, to understand",
+    "gloss": "to listen; to hear",
     "radical": "口",
     "decomposition": "⿰口斤",
     "components": [
@@ -13693,7 +13693,7 @@
     "wordReadings": [
       "kě"
     ],
-    "gloss": "may, can, -able",
+    "gloss": "can; may",
     "radical": "口",
     "decomposition": "⿻丁口",
     "components": [
@@ -13750,7 +13750,7 @@
     "wordReadings": [
       "hái"
     ],
-    "gloss": "also, besides, still",
+    "gloss": "also; still",
     "radical": "辶",
     "decomposition": "⿺辶不",
     "components": [
@@ -13856,7 +13856,7 @@
     "wordReadings": [
       "néng"
     ],
-    "gloss": "can, may, capable",
+    "gloss": "can; to be able to",
     "radical": "⺼",
     "decomposition": "⿰⿱厶⺼⿱匕匕",
     "components": [
@@ -13884,7 +13884,7 @@
         },
         {
           "part": "月",
-          "meaning": "bear's body",
+          "meaning": "moon",
           "role": "shape"
         },
         {
@@ -13898,14 +13898,14 @@
           "role": "shape"
         }
       ],
-      "story": "能 began as a bear: head 厶, body 月, claws 匕匕 — bears can 能 do anything.",
+      "story": "A bear out under the moon 月, head 厶 up and claws 匕匕 out: it can 能 do anything.",
       "sound": "néng is a bit like “nung” (the “ung” of “lung”), rising.",
       "origin": "pictographic"
     },
     "strokeParts": {
       "parts": [
         "厶",
-        "⺼",
+        "月",
         "匕",
         "匕"
       ],
@@ -13932,7 +13932,7 @@
     "wordReadings": [
       "yǐ"
     ],
-    "gloss": "according to, so as to, because of",
+    "gloss": "can (in kěyǐ)",
     "radical": "人",
     "decomposition": "⿰？人",
     "components": [
@@ -13982,7 +13982,7 @@
     "wordReadings": [
       "dǎ"
     ],
-    "gloss": "to attack, to beat, to hit",
+    "gloss": "to make (a phone call); to hit",
     "radical": "扌",
     "decomposition": "⿰扌丁",
     "components": [
@@ -14039,7 +14039,7 @@
     "wordReadings": [
       "shì"
     ],
-    "gloss": "scholar, gentleman, soldier",
+    "gloss": "respected person",
     "radical": "士",
     "decomposition": "？",
     "components": [],
@@ -14066,7 +14066,7 @@
           "role": "shape"
         }
       ],
-      "story": "Ten 十 over one 一: a gentleman 士 with broad shoulders — long line on top, unlike earth 土.",
+      "story": "Ten 十 over one 一: someone respected 士, standing tall — long line on top, unlike earth 土. A lady is 女士.",
       "sound": "shì sounds just like 是 shì: a curled “shrr”, not “she”, falling.",
       "origin": null
     },
@@ -14090,7 +14090,7 @@
     "wordReadings": [
       "xiān"
     ],
-    "gloss": "first, former, previous",
+    "gloss": "first",
     "radical": "儿",
     "decomposition": "⿱⿰？土儿",
     "components": [
@@ -14116,8 +14116,8 @@
         },
         {
           "part": "儿",
-          "meaning": "legs",
-          "role": "meaning"
+          "meaning": "son, here legs",
+          "role": "shape"
         }
       ],
       "story": "Legs 儿 striding over the ground 土 ahead of everyone — first 先; 先生, “born first”, means Mr.",
@@ -14149,7 +14149,7 @@
     "wordReadings": [
       "wèi"
     ],
-    "gloss": "interjection used to call attention",
+    "gloss": "hello (on the phone); hey",
     "radical": "口",
     "decomposition": "⿰口畏",
     "components": [
@@ -14213,7 +14213,7 @@
     "wordReadings": [
       "dào"
     ],
-    "gloss": "method, way, path",
+    "gloss": "way; path",
     "radical": "辶",
     "decomposition": "⿺辶首",
     "components": [
@@ -14299,8 +14299,8 @@
       "parts": [
         {
           "part": "月",
-          "meaning": "flesh",
-          "role": "meaning"
+          "meaning": "moon",
+          "role": "shape"
         },
         {
           "part": "亠",
@@ -14313,13 +14313,13 @@
           "role": "shape"
         }
       ],
-      "story": "Flesh 月 under a lid 亠, full of fierce 凶 ideas — brain 脑; 电脑, “electric brain”, is a computer.",
+      "story": "Under the moon 月, fierce 凶 ideas buzz beneath the lid 亠 of my head: my brain 脑. 电脑, “electric brain”, is a computer.",
       "sound": "nǎo is a bit like “now”, low and dipping.",
       "origin": "pictophonetic"
     },
     "strokeParts": {
       "parts": [
-        "⺼",
+        "月",
         "亠",
         "凶"
       ],
@@ -14346,7 +14346,7 @@
     "wordReadings": [
       "zhèng"
     ],
-    "gloss": "straight, right, proper",
+    "gloss": "exactly; in the middle of (doing)",
     "radical": "止",
     "decomposition": "⿱一止",
     "components": [
@@ -14367,8 +14367,8 @@
       "parts": [
         {
           "part": "一",
-          "meaning": "line",
-          "role": "meaning"
+          "meaning": "one, here a line",
+          "role": "shape"
         },
         {
           "part": "止",
@@ -14403,7 +14403,7 @@
     "wordReadings": [
       "zhī"
     ],
-    "gloss": "to know, to perceive, to comprehend",
+    "gloss": "to know (a fact)",
     "radical": "矢",
     "decomposition": "⿰矢口",
     "components": [
@@ -14463,7 +14463,7 @@
     "wordReadings": [
       "tí"
     ],
-    "gloss": "forehead, headline, title",
+    "gloss": "question; topic",
     "radical": "页",
     "decomposition": "⿺是页",
     "components": [
@@ -14530,7 +14530,7 @@
     "wordReadings": [
       "bìng"
     ],
-    "gloss": "sickness, illness, disease",
+    "gloss": "illness; to be ill",
     "radical": "疒",
     "decomposition": "⿸疒丙",
     "components": [
@@ -14594,7 +14594,7 @@
     "wordReadings": [
       "xi"
     ],
-    "gloss": "to end, to cease, to put a stop to",
+    "gloss": "to rest; breath",
     "radical": "心",
     "decomposition": "⿱自心",
     "components": [
@@ -14656,7 +14656,7 @@
     "wordReadings": [
       "yī"
     ],
-    "gloss": "to cure, to heal, to treat",
+    "gloss": "doctor; to heal",
     "radical": "匸",
     "decomposition": "⿷匸矢",
     "components": [
@@ -14716,7 +14716,7 @@
     "wordReadings": [
       "xiū"
     ],
-    "gloss": "to rest, to stop, to retire",
+    "gloss": "to rest",
     "radical": "亻",
     "decomposition": "⿰亻木",
     "components": [
@@ -14773,7 +14773,7 @@
       "bǐ"
     ],
     "wordReadings": [],
-    "gloss": "to compare, liken, comparison",
+    "gloss": "to compare",
     "radical": "比",
     "decomposition": "⿰匕匕",
     "components": [
@@ -14814,7 +14814,7 @@
       "dì"
     ],
     "wordReadings": [],
-    "gloss": "earth, ground, soil",
+    "gloss": "ground; earth",
     "radical": "土",
     "decomposition": "⿰土也",
     "components": [
@@ -14855,7 +14855,7 @@
       "zhǎng"
     ],
     "wordReadings": [],
-    "gloss": "long, lasting, to excel in",
+    "gloss": "long (cháng); to grow (zhǎng)",
     "radical": "长",
     "decomposition": "⿻？一",
     "components": [
@@ -14890,7 +14890,7 @@
       "guo"
     ],
     "wordReadings": [],
-    "gloss": "pass, to go across, to pass through",
+    "gloss": "to pass; past",
     "radical": "辶",
     "decomposition": "⿺辶寸",
     "components": [
@@ -14931,7 +14931,7 @@
       "wèi"
     ],
     "wordReadings": [],
-    "gloss": "to do, to act, to handle",
+    "gloss": "for; because of",
     "radical": "丶",
     "decomposition": "⿻丶⿴力丶",
     "components": [

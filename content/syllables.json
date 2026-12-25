@@ -10,11 +10,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/ma1.xiaoxiao.normal.mp3",
-        "slow": "syllables/ma1.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/ma1.xiaoyi.normal.mp3",
         "slow": "syllables/ma1.xiaoyi.slow.mp3"
@@ -146,11 +141,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/ba3.xiaoxiao.normal.mp3",
         "slow": "syllables/ba3.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/ba3.xiaoyi.normal.mp3",
-        "slow": "syllables/ba3.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -231,11 +221,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/yi3.xiaoxiao.normal.mp3",
-        "slow": "syllables/yi3.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/yi3.xiaoyi.normal.mp3",
         "slow": "syllables/yi3.xiaoyi.slow.mp3"
@@ -274,11 +259,6 @@
       "toneSets: wu"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/wu1.xiaoxiao.normal.mp3",
-        "slow": "syllables/wu1.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/wu1.xiaoyi.normal.mp3",
@@ -367,11 +347,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/yu1.xiaoxiao.normal.mp3",
         "slow": "syllables/yu1.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/yu1.xiaoyi.normal.mp3",
-        "slow": "syllables/yu1.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -523,11 +498,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/shi4.xiaoxiao.normal.mp3",
         "slow": "syllables/shi4.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/shi4.xiaoyi.normal.mp3",
-        "slow": "syllables/shi4.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -678,11 +648,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/tang3.xiaoxiao.normal.mp3",
         "slow": "syllables/tang3.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/tang3.xiaoyi.normal.mp3",
-        "slow": "syllables/tang3.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -744,11 +709,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/wan2.xiaoxiao.normal.mp3",
         "slow": "syllables/wan2.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/wan2.xiaoyi.normal.mp3",
-        "slow": "syllables/wan2.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -788,11 +748,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/wan4.xiaoxiao.normal.mp3",
         "slow": "syllables/wan4.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/wan4.xiaoyi.normal.mp3",
-        "slow": "syllables/wan4.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -829,11 +784,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/tong2.xiaoxiao.normal.mp3",
-        "slow": "syllables/tong2.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/tong2.xiaoyi.normal.mp3",
         "slow": "syllables/tong2.xiaoyi.slow.mp3"
@@ -854,11 +804,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/tong3.xiaoxiao.normal.mp3",
         "slow": "syllables/tong3.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/tong3.xiaoyi.normal.mp3",
-        "slow": "syllables/tong3.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -943,11 +888,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/qi3.xiaoxiao.normal.mp3",
         "slow": "syllables/qi3.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/qi3.xiaoyi.normal.mp3",
-        "slow": "syllables/qi3.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -965,11 +905,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/qi4.xiaoxiao.normal.mp3",
         "slow": "syllables/qi4.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/qi4.xiaoyi.normal.mp3",
-        "slow": "syllables/qi4.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1077,11 +1012,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/fang1.xiaoxiao.normal.mp3",
         "slow": "syllables/fang1.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/fang1.xiaoyi.normal.mp3",
-        "slow": "syllables/fang1.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1185,11 +1115,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/zhu2.xiaoxiao.normal.mp3",
-        "slow": "syllables/zhu2.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/zhu2.xiaoyi.normal.mp3",
         "slow": "syllables/zhu2.xiaoyi.slow.mp3"
@@ -1277,11 +1202,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/xiang2.xiaoxiao.normal.mp3",
         "slow": "syllables/xiang2.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/xiang2.xiaoyi.normal.mp3",
-        "slow": "syllables/xiang2.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1343,11 +1263,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/chi1.xiaoxiao.normal.mp3",
         "slow": "syllables/chi1.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/chi1.xiaoyi.normal.mp3",
-        "slow": "syllables/chi1.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1410,11 +1325,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/chi4.xiaoxiao.normal.mp3",
         "slow": "syllables/chi4.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/chi4.xiaoyi.normal.mp3",
-        "slow": "syllables/chi4.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1428,11 +1338,6 @@
       "toneSets: lao"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/lao1.xiaoxiao.normal.mp3",
-        "slow": "syllables/lao1.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/lao1.xiaoyi.normal.mp3",
@@ -1450,11 +1355,6 @@
       "toneSets: lao"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/lao2.xiaoxiao.normal.mp3",
-        "slow": "syllables/lao2.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/lao2.xiaoyi.normal.mp3",
@@ -1498,11 +1398,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/lao4.xiaoxiao.normal.mp3",
         "slow": "syllables/lao4.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/lao4.xiaoyi.normal.mp3",
-        "slow": "syllables/lao4.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1605,11 +1500,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/guo2.xiaoxiao.normal.mp3",
-        "slow": "syllables/guo2.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/guo2.xiaoyi.normal.mp3",
         "slow": "syllables/guo2.xiaoyi.slow.mp3"
@@ -1630,11 +1520,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/guo3.xiaoxiao.normal.mp3",
         "slow": "syllables/guo3.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/guo3.xiaoyi.normal.mp3",
-        "slow": "syllables/guo3.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -1670,11 +1555,6 @@
       "toneSets: tian"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/tian2.xiaoxiao.normal.mp3",
-        "slow": "syllables/tian2.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/tian2.xiaoyi.normal.mp3",
@@ -1714,11 +1594,6 @@
       "toneSets: mai"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/mai2.xiaoxiao.normal.mp3",
-        "slow": "syllables/mai2.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/mai2.xiaoyi.normal.mp3",
@@ -1803,11 +1678,6 @@
       "toneSets: ge"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/ge2.xiaoxiao.normal.mp3",
-        "slow": "syllables/ge2.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/ge2.xiaoyi.normal.mp3",
@@ -2024,11 +1894,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/zi1.xiaoxiao.normal.mp3",
-        "slow": "syllables/zi1.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/zi1.xiaoyi.normal.mp3",
         "slow": "syllables/zi1.xiaoyi.slow.mp3"
@@ -2071,11 +1936,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/si1.xiaoxiao.normal.mp3",
         "slow": "syllables/si1.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/si1.xiaoyi.normal.mp3",
-        "slow": "syllables/si1.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -2112,11 +1972,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/zu1.xiaoxiao.normal.mp3",
-        "slow": "syllables/zu1.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/zu1.xiaoyi.normal.mp3",
         "slow": "syllables/zu1.xiaoyi.slow.mp3"
@@ -2134,11 +1989,6 @@
       "finals: ü after j, q, x"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/ju1.xiaoxiao.normal.mp3",
-        "slow": "syllables/ju1.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/ju1.xiaoyi.normal.mp3",
@@ -2205,11 +2055,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/qu1.xiaoxiao.normal.mp3",
         "slow": "syllables/qu1.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/qu1.xiaoyi.normal.mp3",
-        "slow": "syllables/qu1.xiaoyi.slow.mp3"
       }
     ]
   },
@@ -2268,11 +2113,6 @@
       "finals: ü after j, q, x"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/xu1.xiaoxiao.normal.mp3",
-        "slow": "syllables/xu1.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/xu1.xiaoyi.normal.mp3",
@@ -2334,11 +2174,6 @@
       "initials: r"
     ],
     "audio": [
-      {
-        "voice": "xiaoxiao",
-        "normal": "syllables/ren2.xiaoxiao.normal.mp3",
-        "slow": "syllables/ren2.xiaoxiao.slow.mp3"
-      },
       {
         "voice": "xiaoyi",
         "normal": "syllables/ren2.xiaoyi.normal.mp3",
@@ -2577,11 +2412,6 @@
     ],
     "audio": [
       {
-        "voice": "xiaoxiao",
-        "normal": "syllables/nv3.xiaoxiao.normal.mp3",
-        "slow": "syllables/nv3.xiaoxiao.slow.mp3"
-      },
-      {
         "voice": "xiaoyi",
         "normal": "syllables/nv3.xiaoyi.normal.mp3",
         "slow": "syllables/nv3.xiaoyi.slow.mp3"
@@ -2712,11 +2542,6 @@
         "voice": "xiaoxiao",
         "normal": "syllables/er2.xiaoxiao.normal.mp3",
         "slow": "syllables/er2.xiaoxiao.slow.mp3"
-      },
-      {
-        "voice": "xiaoyi",
-        "normal": "syllables/er2.xiaoyi.normal.mp3",
-        "slow": "syllables/er2.xiaoyi.slow.mp3"
       }
     ]
   },

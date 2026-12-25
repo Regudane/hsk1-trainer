@@ -7421,7 +7421,7 @@
             {
               "text": {
                 "hanzi": "在学校前边的商店。",
-                "pinyin": "Zài xuéxiào qiánbiān de shāngdiàn.",
+                "pinyin": "Zài xuéxiào qiánbian de shāngdiàn.",
                 "tokens": [
                   {
                     "text": "在",
@@ -7450,9 +7450,9 @@
                   },
                   {
                     "text": "边",
-                    "pinyin": "biān",
+                    "pinyin": "bian",
                     "syllables": [
-                      "biān"
+                      "bian"
                     ],
                     "word": "w011"
                   },
@@ -17856,7 +17856,7 @@
             {
               "text": {
                 "hanzi": "在电影院后边。",
-                "pinyin": "Zài diànyǐngyuàn hòubiān.",
+                "pinyin": "Zài diànyǐngyuàn hòubian.",
                 "tokens": [
                   {
                     "text": "在",
@@ -17886,9 +17886,9 @@
                   },
                   {
                     "text": "边",
-                    "pinyin": "biān",
+                    "pinyin": "bian",
                     "syllables": [
-                      "biān"
+                      "bian"
                     ],
                     "word": "w011"
                   },

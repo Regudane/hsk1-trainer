@@ -1357,9 +1357,9 @@
       "w147"
     ],
     "audio": {
-      "voice": "yunyang",
-      "normal": "stories/t01_4a2c93.yunyang.normal.mp3",
-      "slow": "stories/t01_4a2c93.yunyang.slow.mp3"
+      "voice": "yunxi",
+      "normal": "stories/t01_4a2c93.yunxi.normal.mp3",
+      "slow": "stories/t01_4a2c93.yunxi.slow.mp3"
     }
   },
   {
@@ -11019,9 +11019,9 @@
       "w056"
     ],
     "audio": {
-      "voice": "yunxi",
-      "normal": "stories/t06_45a99e.yunxi.normal.mp3",
-      "slow": "stories/t06_45a99e.yunxi.slow.mp3"
+      "voice": "yunyang",
+      "normal": "stories/t06_45a99e.yunyang.normal.mp3",
+      "slow": "stories/t06_45a99e.yunyang.slow.mp3"
     }
   },
   {
@@ -22423,7 +22423,7 @@
   {
     "id": "t10_e6db71",
     "hanzi": "这时候，椅子下边有一只狗。",
-    "pinyin": "Zhè shíhou, yǐzi xiàbiān yǒu yì zhī gǒu.",
+    "pinyin": "Zhè shíhou, yǐzi xiàbian yǒu yì zhī gǒu.",
     "tokens": [
       {
         "text": "这",
@@ -22466,9 +22466,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -22533,7 +22533,7 @@
   {
     "id": "t10_a98409",
     "hanzi": "是查理的狗。它的前边都是饺子！",
-    "pinyin": "Shì Chálǐ de gǒu. Tā de qiánbiān dōu shì jiǎozi!",
+    "pinyin": "Shì Chálǐ de gǒu. Tā de qiánbian dōu shì jiǎozi!",
     "tokens": [
       {
         "text": "是",
@@ -22599,9 +22599,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -22903,7 +22903,7 @@
   {
     "id": "t10_80a5b4",
     "hanzi": "超市前边有一家饭店。",
-    "pinyin": "Chāoshì qiánbiān yǒu yì jiā fàndiàn.",
+    "pinyin": "Chāoshì qiánbian yǒu yì jiā fàndiàn.",
     "tokens": [
       {
         "text": "超市",
@@ -22924,9 +22924,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -23125,7 +23125,7 @@
   {
     "id": "t10_587450",
     "hanzi": "狗在椅子下边，很高兴。",
-    "pinyin": "Gǒu zài yǐzi xiàbiān, hěn gāoxìng.",
+    "pinyin": "Gǒu zài yǐzi xiàbian, hěn gāoxìng.",
     "tokens": [
       {
         "text": "狗",
@@ -23162,9 +23162,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -23383,7 +23383,7 @@
   {
     "id": "t10_277417",
     "hanzi": "在我的新家。我住在超市后边。",
-    "pinyin": "Zài wǒ de xīn jiā. Wǒ zhù zài chāoshì hòubiān.",
+    "pinyin": "Zài wǒ de xīn jiā. Wǒ zhù zài chāoshì hòubian.",
     "tokens": [
       {
         "text": "在",
@@ -23473,9 +23473,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -23508,7 +23508,7 @@
   {
     "id": "t10_a24810",
     "hanzi": "七点，超市前边，好吗？",
-    "pinyin": "Qī diǎn, chāoshì qiánbiān, hǎo ma?",
+    "pinyin": "Qī diǎn, chāoshì qiánbian, hǎo ma?",
     "tokens": [
       {
         "text": "七",
@@ -23550,9 +23550,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -23687,7 +23687,7 @@
   {
     "id": "t10_3f831b",
     "hanzi": "星期六晚上，查理在超市前边。",
-    "pinyin": "Xīngqī liù wǎnshang, Chálǐ zài chāoshì qiánbiān.",
+    "pinyin": "Xīngqī liù wǎnshang, Chálǐ zài chāoshì qiánbian.",
     "tokens": [
       {
         "text": "星期",
@@ -23756,9 +23756,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -24156,7 +24156,7 @@
   {
     "id": "t10_f1159d",
     "hanzi": "在你后边！",
-    "pinyin": "Zài nǐ hòubiān!",
+    "pinyin": "Zài nǐ hòubian!",
     "tokens": [
       {
         "text": "在",
@@ -24184,9 +24184,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -26754,7 +26754,7 @@
   {
     "id": "t11_873407",
     "hanzi": "在一家超市后边。",
-    "pinyin": "Zài yì jiā chāoshì hòubiān.",
+    "pinyin": "Zài yì jiā chāoshì hòubian.",
     "tokens": [
       {
         "text": "在",
@@ -26799,9 +26799,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -27166,7 +27166,7 @@
   {
     "id": "t11_286abf",
     "hanzi": "这家超市后边是书店。",
-    "pinyin": "Zhè jiā chāoshì hòubiān shì shūdiàn.",
+    "pinyin": "Zhè jiā chāoshì hòubian shì shūdiàn.",
     "tokens": [
       {
         "text": "这",
@@ -27203,9 +27203,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -27253,7 +27253,7 @@
   {
     "id": "t11_73fe2a",
     "hanzi": "那家超市后边是商店。",
-    "pinyin": "Nà jiā chāoshì hòubiān shì shāngdiàn.",
+    "pinyin": "Nà jiā chāoshì hòubian shì shāngdiàn.",
     "tokens": [
       {
         "text": "那",
@@ -27290,9 +27290,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -27722,7 +27722,7 @@
   {
     "id": "t11_56c34c",
     "hanzi": "查理，你家后边有一家大超市！",
-    "pinyin": "Chálǐ, nǐ jiā hòubiān yǒu yì jiā dà chāoshì!",
+    "pinyin": "Chálǐ, nǐ jiā hòubian yǒu yì jiā dà chāoshì!",
     "tokens": [
       {
         "text": "查理",
@@ -27764,9 +27764,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -27922,7 +27922,7 @@
   {
     "id": "t11_5dea4d",
     "hanzi": "那超市后边是什么？",
-    "pinyin": "Nà chāoshì hòubiān shì shénme?",
+    "pinyin": "Nà chāoshì hòubian shì shénme?",
     "tokens": [
       {
         "text": "那",
@@ -27951,9 +27951,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -28000,7 +28000,7 @@
   {
     "id": "t11_d5d759",
     "hanzi": "超市后边是一家饭店。",
-    "pinyin": "Chāoshì hòubiān shì yì jiā fàndiàn.",
+    "pinyin": "Chāoshì hòubian shì yì jiā fàndiàn.",
     "tokens": [
       {
         "text": "超市",
@@ -28021,9 +28021,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -28168,7 +28168,7 @@
   {
     "id": "t11_868994",
     "hanzi": "查理！它在你家后边！",
-    "pinyin": "Chálǐ! Tā zài nǐ jiā hòubiān!",
+    "pinyin": "Chálǐ! Tā zài nǐ jiā hòubian!",
     "tokens": [
       {
         "text": "查理",
@@ -28226,9 +28226,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -32835,7 +32835,7 @@
   {
     "id": "t13_92c359",
     "hanzi": "卖字上边有个十，买字没有。",
-    "pinyin": "Mài zì shàngbiān yǒu gè shí, mǎi zì méiyǒu.",
+    "pinyin": "Mài zì shàngbian yǒu gè shí, mǎi zì méiyǒu.",
     "tokens": [
       {
         "text": "卖",
@@ -32863,9 +32863,9 @@
       },
       {
         "text": "边",
-        "pinyin": "biān",
+        "pinyin": "bian",
         "syllables": [
-          "biān"
+          "bian"
         ],
         "word": "w011"
       },
@@ -32944,9 +32944,9 @@
       "w122"
     ],
     "audio": {
-      "voice": "xiaoyi",
-      "normal": "stories/t13_92c359.xiaoyi.normal.mp3",
-      "slow": "stories/t13_92c359.xiaoyi.slow.mp3"
+      "voice": "xiaoxiao",
+      "normal": "stories/t13_92c359.xiaoxiao.normal.mp3",
+      "slow": "stories/t13_92c359.xiaoxiao.slow.mp3"
     }
   },
   {
